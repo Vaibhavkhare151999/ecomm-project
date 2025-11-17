@@ -1,0 +1,17 @@
+.sign-up h1{
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 80px;
+    color: rgb(62, 38, 218);
+    font-family: cursive;
+}
+.auth-toggle-link{
+    cursor: pointer;
+    margin: 20px;
+    color: blueviolet;
+    font-size: 14px;
+    text-align: left;
+}
+.auth-toggle-link:hover {
+    color: rgb(27, 9, 147);
+}

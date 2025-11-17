@@ -1,0 +1,29 @@
+.search-Item{
+    margin: 25px auto;
+    width: 800px;
+    border-top: 1px solid #ddd;
+    padding: 10px;
+}
+.search-Item img{
+    width: 100%;
+    object-fit: contain;
+    height: 150 px;
+} 
+.search-Item h6{
+    font-size: 24px;
+    color: blue;
+}
+.search-Item p{
+    margin: 5px;
+}
+.search-Item span{
+    margin-right: 10px;
+}
+.searchProductCheck{
+    font-size: 24px;
+    padding: auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 100;
+    text-align: center;
+    padding-top: 20px;
+}

@@ -1,0 +1,18 @@
+table{
+    text-align: left;
+    color: rgb(62, 38, 218);
+    border-collapse: collapse;
+}
+table td, table th{
+    border: 1px solid rgb(62, 38, 218);
+    padding: 10px;
+    min-height: 160px;
+}
+
+img{
+    width:100px;
+    height: 100px;
+}
+.adjust-edit-link{
+    margin-left: 10px;
+}

@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+.nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav h1 {
+
+    color: #333333 ;
+    margin: 0;
+    font-size: 40px;
+    font-family: Roboto;
+
+}
+
+.nav ul {
+
+    margin: 0px;
+    list-style-type: none;
+    display: inline-flex;
+    padding: 0px;
+
+}
+
+.nav li {
+    padding-left: 15px;
+    padding-top: 15px;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #333333 ;
+    font-family: cursive;
+    cursor: pointer;
+}
+
+.nav .nav-search input {
+    flex: 1;
+    border-block-width: 1px;
+    border-color: #333333 ;
+    height: 39px;
+    border-right: none;
+}
+
+.nav .nav-search button {
+    background-color: #333333 ; /* Green */
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 15px;
+    border-left: 0px;
+    cursor: pointer;
+}
+.nav-search {
+    margin-left: 5%;
+    margin-top: 5px;
+    display: flex;
+    flex: 1;
+    margin-right: 5%;
+}
+h1 a{
+    color: #333333 ;
+    text-decoration: none;
+}
+.suggested-result{
+    position: absolute;
+    display: list-item !important;
+    z-index: 10;
+    background-color: white;
+    width: 300px;
+    top: 20%;
+    border: 1px solid #ddd;
+}
+.suggested-result li{
+    border: 1px solid #fff;
+    padding: 5px;
+}
+.suggested-result li a{
+    cursor: pointer;
+    color: blueviolet;
+}

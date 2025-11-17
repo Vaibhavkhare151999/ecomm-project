@@ -1,0 +1,51 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+body {
+    font-family: Roboto;
+    background-color:rgba(254, 255, 255, 0.922) ;
+}
+
+.container {
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 5%;
+}
+
+.common-form {
+    text-align: center;
+    display: flex;
+    margin: auto;
+    flex-direction: column;
+    width: 300px;
+}
+
+.common-input {
+    height: 35px;
+    margin-bottom: 20px;
+    border: 1px solid;
+    padding-left: 10px;
+    border-radius: 4px;
+    color: #333333 ;
+}
+
+.common-button {
+    height: 35px;
+    border: 1px solid #333333 ;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.error-p{
+    color: red;
+}
+.message-p{
+    color: green;
+    text-align: center
+}
+.invalid-input{
+    color: red;
+    font-size: 12px;
+    margin-top: -20px;
+}
+button:disabled{
+    cursor:not-allowed;
+}

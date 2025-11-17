@@ -1,0 +1,25 @@
+<div class="row product-details" *ngIf="productData">
+<div class="col-sm-6">
+    <img class="productImage" src="{{productData.image}}" alt="">
+</div>
+<div class="col-sm-6">
+    <div class="details">
+        <h1>{{productData.name}}</h1>
+        <h3>Price: {{productData.price}}</h3>
+        <div>
+            Color:
+            <h5 [style.backgroundColor]="productData.color" class="product-color"></h5>
+        </div>
+        <h6>Category : {{productData.category}}</h6>
+        <h6>Description : {{productData.description}}</h6>
+        <button *ngIf="!removeCart" class="common-button" (click)="AddToCart()">Add To Cart</button>
+        <button *ngIf="removeCart" class="common-button" (click)="removeToCart(productData.id)">Remove To Cart</button>
+        <button class="common-button">Buy Now</button>
+        <div class="quantity-group">
+            <button (click)="handelQuantity('minus')">-</button>
+            <input type="text" value="{{productQuantity}}">
+            <button (click)="handelQuantity('plus')">+</button>
+        </div>
+    </div>
+</div>
+</div>

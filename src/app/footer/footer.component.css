@@ -1,0 +1,18 @@
+.footer{
+    padding: 6px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color:#ecf0f1;
+}
+.footer ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+.footer ul li a{
+    color: #333333;
+    text-decoration: double;
+}

@@ -1,0 +1,233 @@
+{
+  "seller": [
+    {
+      "name": "Vaibhav Khare",
+      "email": "kharevaibhav151999@gmail.com",
+      "password": "Vaibhav@123",
+      "id": 1
+    },
+    {
+      "name": "Vaibhav Khare",
+      "password": "Vaibhav@1234",
+      "email": "kharevaibhav151999@gmail.com",
+      "id": 2
+    },
+    {
+      "name": "Scott",
+      "password": "scott@12345",
+      "email": "scott@gmail.com",
+      "id": 3
+    },
+    {
+      "name": "Vaibhav Khare",
+      "password": "kharevjhvaslvsd j",
+      "email": "kjbdbskjcbsc13567140 `8t13127",
+      "id": 4
+    },
+    {
+      "name": "",
+      "password": "",
+      "email": "",
+      "id": 5
+    },
+    {
+      "name": "Alina",
+      "password": "Alina@1",
+      "email": "alina@test.com",
+      "id": 6
+    },
+    {
+      "name": "Rohit",
+      "password": "Rohit@45",
+      "email": "rohit.sharma@gmail.com",
+      "id": 7
+    }
+  ],
+  "products": [
+    {
+      "name": "Smart Watch",
+      "price": "3500",
+      "color": "Black",
+      "category": "FireBolt",
+      "description": "Good Quality",
+      "image": "https://m.media-amazon.com/images/I/41LOv6wBGqL._SX300_SY300_QL70_FMwebp_.jpg",
+      "id": 1
+    },
+    {
+      "name": "Shoes",
+      "price": "2000",
+      "color": "Blue-Orange",
+      "category": "PlayBold",
+      "description": "Good Product",
+      "image": "https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/29abad8d7ae64654b001adb90136819e_9366/RUNMAGICA_SHOES_Blue_EY2972_01_standard.jpg",
+      "id": 2
+    },
+    {
+      "name": "Shirt",
+      "price": "2000",
+      "color": "Brown",
+      "category": "PlayBold",
+      "description": "Good Pro",
+      "image": "https://m.media-amazon.com/images/I/71MaGTXl7ML._SY879_.jpg",
+      "id": 3
+    },
+    {
+      "name": "HeadPhone",
+      "price": "4000",
+      "color": "Black",
+      "category": "PlayBold",
+      "description": "Good Product",
+      "image": "https://m.media-amazon.com/images/I/614q47uoPNL._AC_UF1000,1000_QL80_.jpg",
+      "id": 4
+    },
+    {
+      "name": "Shirt",
+      "price": "2000",
+      "color": "Black",
+      "category": "PlayBold",
+      "description": "Good Pro",
+      "image": "https://boysgetsadtoo.com/cdn/shop/products/block-logo-hoody-pink-428685.jpg?v=1660600699",
+      "id": 5
+    },
+    {
+      "name": "Mobile",
+      "price": "20000",
+      "color": "Brown",
+      "category": "Iphone",
+      "description": "Good Product",
+      "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-7inch-naturaltitanium?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1692845702708",
+      "id": 6
+    },
+    {
+      "name": "Laptop",
+      "price": "54000",
+      "color": "Silver",
+      "category": "HP",
+      "description": "i3 , 8 GB RAM",
+      "image": "https://m.media-amazon.com/images/I/61Dw5Z8LzJL._AC_UF1000,1000_QL80_.jpg",
+      "id": 7
+    },
+    {
+      "name": "Hoody ",
+      "price": "2000",
+      "color": "Brown",
+      "category": "PlayBold",
+      "description": "Good Product",
+      "image": "https://assets.ajio.com/medias/sys_master/root/20230624/e4ea/649663cfeebac147fcf20ce0/-1117Wx1400H-465324816-tan-MODEL.jpg",
+      "id": 8
+    }
+  ],
+  "users": [
+    {
+      "username": "Vaibhav_khare",
+      "email": "kharevaibhav151999@gmail.com",
+      "password": "Vaibhav@1",
+      "id": 1
+    },
+    {
+      "username": "Vaibhav_khare",
+      "email": "kharevaibhav15199@gmail.com",
+      "password": "Vaibhav@2",
+      "id": 2
+    },
+    {
+      "username": "Vaibhav_khare",
+      "email": "kharevaibhav151999@gmail.com",
+      "password": "Vaibhav@1",
+      "id": 3
+    },
+    {
+      "username": "Vaibhav_khare",
+      "email": "kharevaibhav151999@gmail.com",
+      "password": "Vaibhav@1",
+      "id": 4
+    },
+    {
+      "username": "Vaibhav_khare",
+      "email": "kharevaibhav151999@gmail.com",
+      "password": "Vaibhav@1",
+      "id": 5
+    },
+    {
+      "username": "Vaibhav_khare",
+      "email": "kharevaibhav151999@gmail.com",
+      "password": "Vaibhav@1",
+      "id": 6
+    },
+    {
+      "username": "Vaibhav_khare",
+      "email": "kharevaibhav151999@gmail.com",
+      "password": "Vaibhav@1",
+      "id": 7
+    },
+    {
+      "username": "Vaibhav_khare",
+      "email": "kharevaibhav151999@gmail.com",
+      "password": "Vaibhav@1",
+      "id": 8
+    },
+    {
+      "username": "Vaibhav_khare",
+      "email": "kharevaibhav151999@gmail.com",
+      "password": "klashbc",
+      "id": 9
+    },
+    {
+      "username": "Vaibhav_khare",
+      "email": "kharevaibhav151999@gmail.com",
+      "password": "Vaibhav@1",
+      "id": 10
+    }
+  ],
+  "cart": [
+    {
+      "name": "Smart Watch",
+      "price": "3500",
+      "color": "Black",
+      "category": "FireBolt",
+      "description": "Good Quality",
+      "image": "https://m.media-amazon.com/images/I/41LOv6wBGqL._SX300_SY300_QL70_FMwebp_.jpg",
+      "quantity": 5,
+      "userId": 2,
+      "productId": 1,
+      "id": 9
+    },
+    {
+      "name": "Smart Watch",
+      "price": "3500",
+      "color": "Black",
+      "category": "FireBolt",
+      "description": "Good Quality",
+      "image": "https://m.media-amazon.com/images/I/41LOv6wBGqL._SX300_SY300_QL70_FMwebp_.jpg",
+      "quantity": 5,
+      "userId": 2,
+      "productId": 1,
+      "id": 10
+    },
+    {
+      "name": "Smart Watch",
+      "price": "3500",
+      "color": "Black",
+      "category": "FireBolt",
+      "description": "Good Quality",
+      "image": "https://m.media-amazon.com/images/I/41LOv6wBGqL._SX300_SY300_QL70_FMwebp_.jpg",
+      "quantity": 1,
+      "userId": 2,
+      "productId": 1,
+      "id": 11
+    },
+    {
+      "name": "Smart Watch",
+      "price": "3500",
+      "color": "Black",
+      "category": "FireBolt",
+      "description": "Good Quality",
+      "image": "https://m.media-amazon.com/images/I/41LOv6wBGqL._SX300_SY300_QL70_FMwebp_.jpg",
+      "quantity": 1,
+      "userId": 2,
+      "productId": 1,
+      "id": 12
+    }
+  ],
+  "orders": []
+}

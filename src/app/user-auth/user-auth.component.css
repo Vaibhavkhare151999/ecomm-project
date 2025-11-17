@@ -1,0 +1,14 @@
+.user-auth h1{
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 80px;
+    color: rgb(62, 38, 218);
+    font-family: cursive;
+}
+.user-auth{
+    margin-bottom: 50px;
+}
+.common-form p a{
+    color: blueviolet;
+    cursor: pointer;
+}
